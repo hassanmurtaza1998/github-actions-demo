@@ -27,10 +27,12 @@ jobs:
 
       # Runs a single command using the runners shell
       - name: Run a one-line script
-        run: echo Hello, world!
+        run: echo Hello, Hassan Murtaza!
 
       # Runs a set of commands using the runners shell
       - name: Run a multi-line script
         run: |
-          echo Add other actions to build,
-          echo test, and deploy your project.
+          echo Hello, Am Hassan Murtaza a Full Stack Developer and Softwre Engineer.
+          echo I am working as Ai Software Engineer in DeepQuery.
+          echo I love programming and DevOps alot.
+          echo Currently, I am learning Github Actions which is the part of DevOps.
