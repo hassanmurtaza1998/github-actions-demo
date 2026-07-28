@@ -1,1 +1,19 @@
+name: Test Configuration Variables
 
+on: 
+  workflow_dispatch
+
+env:
+  CLOUD: Google-Cloud
+
+jobs:
+  greeting-job:
+    runs-on: ubuntu-latest
+    env:
+      GREETING: Hello
+    steps:
+      - name: Greeting Message With Workflow and Configuration Variables
+        run: echo "$GREETING, $FIRST_NAME $LAST_NAME from $CLOUD, Your Project ID is ${{ vars.PROJECT_ID }}"
+        env:
+          FIRST_NAME: Hassan
+          LAST_NAME: Murtaza
